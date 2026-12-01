@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fcaf99b15cc31e74288e4d52652e7a37, type: 3}
+  m_Name: Barraca_quiabo
+  m_EditorClassIdentifier: Assembly-CSharp::StallData
+  stallName: Quiabo
+  productName: Refogado de quiabo
+  story: "Refogado com tomate, cebola e pimenta-de-cheiro, o quiabo chega \xE0 mesa simples e cheio de sabor. \xC9 a comida de todo dia de muita casa ribeirinha."
+  price: 8
+  stallSprite: {fileID: 21300000, guid: b8f237773799e4f45a4401807406d381, type: 3}
+  consumeKind: 1
+  consumeAmount: 15

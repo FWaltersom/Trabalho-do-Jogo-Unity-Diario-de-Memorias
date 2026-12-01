@@ -1,0 +1,6 @@
+Resolução de referência: 1672 x 941 (Canvas Scaler: Scale With Screen Size, 1672x941, Match 0.5)
+Posições (pixels da imagem, canto superior esquerdo -> use Anchor Middle Center no Unity):
+NovoJogo        x=782  y=458  tam 478x113
+DiarioViagem    x=788  y=571  tam 470x104
+Configuracoes   x=788  y=675  tam 470x103
+Sair            x=788  y=775  tam 470x102

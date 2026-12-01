@@ -1,0 +1,574 @@
+fileFormatVersion: 2
+guid: 148bae3c38700a0439345f8841e74104
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2857173642180292291
+    second: Folha de Sprites do Menino Aventureiro_0
+  - first:
+      213: -390350354156395780
+    second: Folha de Sprites do Menino Aventureiro_1
+  - first:
+      213: -2400992300938060695
+    second: Folha de Sprites do Menino Aventureiro_2
+  - first:
+      213: 4690894782920274845
+    second: Folha de Sprites do Menino Aventureiro_3
+  - first:
+      213: 1453385646698943659
+    second: Folha de Sprites do Menino Aventureiro_4
+  - first:
+      213: 1098443847043395280
+    second: Folha de Sprites do Menino Aventureiro_5
+  - first:
+      213: -2163229071760652213
+    second: Folha de Sprites do Menino Aventureiro_6
+  - first:
+      213: 526335941189747074
+    second: Folha de Sprites do Menino Aventureiro_7
+  - first:
+      213: 6454772331491393720
+    second: Folha de Sprites do Menino Aventureiro_8
+  - first:
+      213: 8779822844484090445
+    second: Folha de Sprites do Menino Aventureiro_9
+  - first:
+      213: -1423019816162739436
+    second: Folha de Sprites do Menino Aventureiro_10
+  - first:
+      213: 1099346118534614283
+    second: Folha de Sprites do Menino Aventureiro_11
+  - first:
+      213: -8907569352393861724
+    second: Folha de Sprites do Menino Aventureiro_12
+  - first:
+      213: -7233278929507212465
+    second: Folha de Sprites do Menino Aventureiro_13
+  - first:
+      213: -5573796954450827837
+    second: Folha de Sprites do Menino Aventureiro_14
+  - first:
+      213: 442986685711546798
+    second: Folha de Sprites do Menino Aventureiro_15
+  - first:
+      213: -5684229199820657533
+    second: Folha de Sprites do Menino Aventureiro_16
+  - first:
+      213: -2735276916070106373
+    second: Folha de Sprites do Menino Aventureiro_17
+  - first:
+      213: 5360478697081661168
+    second: Folha de Sprites do Menino Aventureiro_18
+  - first:
+      213: 6940699683050762789
+    second: Folha de Sprites do Menino Aventureiro_19
+  - first:
+      213: -7609565695868388515
+    second: Folha de Sprites do Menino Aventureiro_20
+  - first:
+      213: -5360232653358254450
+    second: Folha de Sprites do Menino Aventureiro_21
+  - first:
+      213: 636779420194171621
+    second: Folha de Sprites do Menino Aventureiro_22
+  - first:
+      213: 3841077859416153082
+    second: Folha de Sprites do Menino Aventureiro_23
+  - first:
+      213: -7322178302885691722
+    second: Folha de Sprites do Menino Aventureiro_24
+  - first:
+      213: -8304092403373365747
+    second: Folha de Sprites do Menino Aventureiro_25
+  - first:
+      213: -848517575245480341
+    second: Folha de Sprites do Menino Aventureiro_26
+  - first:
+      213: 431515168428222609
+    second: Folha de Sprites do Menino Aventureiro_27
+  - first:
+      213: 5997179779826587931
+    second: Folha de Sprites do Menino Aventureiro_28
+  - first:
+      213: -2952552015577085722
+    second: Folha de Sprites do Menino Aventureiro_29
+  - first:
+      213: -7828635623894935284
+    second: Folha de Sprites do Menino Aventureiro_30
+  - first:
+      213: 491154598399322288
+    second: Folha de Sprites do Menino Aventureiro_31
+  - first:
+      213: 4746785901220851499
+    second: Folha de Sprites do Menino Aventureiro_32
+  - first:
+      213: 7171810704385771638
+    second: Folha de Sprites do Menino Aventureiro_33
+  - first:
+      213: -7311235167249309382
+    second: Folha de Sprites do Menino Aventureiro_34
+  - first:
+      213: 5386860616140641829
+    second: Folha de Sprites do Menino Aventureiro_35
+  - first:
+      213: -2317250758358821214
+    second: Folha de Sprites do Menino Aventureiro_36
+  - first:
+      213: -50623643459684492
+    second: Folha de Sprites do Menino Aventureiro_37
+  - first:
+      213: 1691253393729496429
+    second: Folha de Sprites do Menino Aventureiro_38
+  - first:
+      213: -2597658069638604302
+    second: Folha de Sprites do Menino Aventureiro_39
+  - first:
+      213: 1528384708675808574
+    second: Folha de Sprites do Menino Aventureiro_40
+  - first:
+      213: -1046860275584469112
+    second: Folha de Sprites do Menino Aventureiro_41
+  - first:
+      213: 7708746680797927734
+    second: Folha de Sprites do Menino Aventureiro_42
+  - first:
+      213: 6379113303687404952
+    second: Folha de Sprites do Menino Aventureiro_43
+  - first:
+      213: -4168745495100852924
+    second: Folha de Sprites do Menino Aventureiro_44
+  - first:
+      213: -8491157893827650051
+    second: Folha de Sprites do Menino Aventureiro_45
+  - first:
+      213: 8342465096634708234
+    second: Folha de Sprites do Menino Aventureiro_46
+  - first:
+      213: 7687800958649585510
+    second: Folha de Sprites do Menino Aventureiro_47
+  - first:
+      213: 4929453470920521117
+    second: Folha de Sprites do Menino Aventureiro_48
+  - first:
+      213: -8590142409048919384
+    second: Folha de Sprites do Menino Aventureiro_49
+  - first:
+      213: 8554839599825757892
+    second: Folha de Sprites do Menino Aventureiro_50
+  - first:
+      213: 3460650977720160603
+    second: Folha de Sprites do Menino Aventureiro_51
+  - first:
+      213: -1576649062296561417
+    second: Folha de Sprites do Menino Aventureiro_52
+  - first:
+      213: -4974384390733436195
+    second: Folha de Sprites do Menino Aventureiro_53
+  - first:
+      213: -7411490657919771375
+    second: Folha de Sprites do Menino Aventureiro_54
+  - first:
+      213: 1269677735751354301
+    second: Folha de Sprites do Menino Aventureiro_55
+  - first:
+      213: -7257112311692703441
+    second: Folha de Sprites do Menino Aventureiro_56
+  - first:
+      213: -6598095931625259031
+    second: Folha de Sprites do Menino Aventureiro_57
+  - first:
+      213: -5693435174923132193
+    second: Folha de Sprites do Menino Aventureiro_58
+  - first:
+      213: 6885428921111935842
+    second: Folha de Sprites do Menino Aventureiro_59
+  - first:
+      213: -203836964052892584
+    second: Folha de Sprites do Menino Aventureiro_60
+  - first:
+      213: -1232351257429644153
+    second: Folha de Sprites do Menino Aventureiro_61
+  - first:
+      213: -7394761001220992588
+    second: Folha de Sprites do Menino Aventureiro_62
+  - first:
+      213: -8613818704772135830
+    second: Folha de Sprites do Menino Aventureiro_63
+  - first:
+      213: -2137327358877004926
+    second: Folha de Sprites do Menino Aventureiro_64
+  - first:
+      213: -5003533282595678895
+    second: Folha de Sprites do Menino Aventureiro_65
+  - first:
+      213: 7780526851082230918
+    second: Folha de Sprites do Menino Aventureiro_66
+  - first:
+      213: -2005481766553324369
+    second: Folha de Sprites do Menino Aventureiro_67
+  - first:
+      213: -2313435466061119354
+    second: Folha de Sprites do Menino Aventureiro_68
+  - first:
+      213: 7802981931044283756
+    second: Folha de Sprites do Menino Aventureiro_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 160
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Folha de Sprites do Menino Aventureiro_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 564
+        width: 250
+        height: 440
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cee3c32a48b6a720800000000000000
+      internalID: 2857173642180292291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Folha de Sprites do Menino Aventureiro_1
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 564
+        width: 250
+        height: 440
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf26f8acb62359af0800000000000000
+      internalID: -390350354156395780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Folha de Sprites do Menino Aventureiro_2
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 564
+        width: 250
+        height: 440
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c932a2936fdaed0800000000000000
+      internalID: -2400992300938060695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Folha de Sprites do Menino Aventureiro_3
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 564
+        width: 250
+        height: 440
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9332be93f7691140800000000000000
+      internalID: 4690894782920274845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Folha de Sprites do Menino Aventureiro_4
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 564
+        width: 250
+        height: 440
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba454299b867b2410800000000000000
+      internalID: 1453385646698943659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Folha de Sprites do Menino Aventureiro_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 124
+        width: 250
+        height: 440
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de2cbcebd47e3f00800000000000000
+      internalID: 1098443847043395280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Folha de Sprites do Menino Aventureiro_6
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 124
+        width: 250
+        height: 440
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4888e9de9aaaf1e0800000000000000
+      internalID: -2163229071760652213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Folha de Sprites do Menino Aventureiro_7
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 124
+        width: 250
+        height: 440
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281c227ffbbed4700800000000000000
+      internalID: 526335941189747074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Folha de Sprites do Menino Aventureiro_8
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 124
+        width: 250
+        height: 440
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b080949c35f39950800000000000000
+      internalID: 6454772331491393720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Folha de Sprites do Menino Aventureiro_9
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 124
+        width: 250
+        height: 440
+      alignment: 9
+      pivot: {x: 0.5, y: 0.35}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a755c0c5238d970800000000000000
+      internalID: 8779822844484090445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f9d3f81726a1b4e44bec766941b85894
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":250.0,"y":440.0},"gridSpriteOffset":{"x":0.0,"y":250.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.3499999940395355},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Folha de Sprites do Menino Aventureiro_0: 2857173642180292291
+      Folha de Sprites do Menino Aventureiro_1: -390350354156395780
+      Folha de Sprites do Menino Aventureiro_2: -2400992300938060695
+      Folha de Sprites do Menino Aventureiro_3: 4690894782920274845
+      Folha de Sprites do Menino Aventureiro_4: 1453385646698943659
+      Folha de Sprites do Menino Aventureiro_5: 1098443847043395280
+      Folha de Sprites do Menino Aventureiro_6: -2163229071760652213
+      Folha de Sprites do Menino Aventureiro_7: 526335941189747074
+      Folha de Sprites do Menino Aventureiro_8: 6454772331491393720
+      Folha de Sprites do Menino Aventureiro_9: 8779822844484090445
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

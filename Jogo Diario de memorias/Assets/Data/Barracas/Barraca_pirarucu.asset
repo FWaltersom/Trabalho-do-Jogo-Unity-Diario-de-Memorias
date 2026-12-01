@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fcaf99b15cc31e74288e4d52652e7a37, type: 3}
+  m_Name: Barraca_pirarucu
+  m_EditorClassIdentifier: Assembly-CSharp::StallData
+  stallName: Pirarucu
+  productName: Pirarucu fresco
+  story: "Gigante dos rios, o pirarucu pode passar dos dois metros e \xE9 chamado de bacalhau da Amaz\xF4nia. Comunidades ribeirinhas cuidam da pesca com manejo, para que o peixe nunca acabe."
+  price: 25
+  stallSprite: {fileID: 21300000, guid: 72a88ee0d2cb4b54abe4e156ed6d32d1, type: 3}
+  consumeKind: 1
+  consumeAmount: 40
